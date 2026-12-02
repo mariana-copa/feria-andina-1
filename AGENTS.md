@@ -10,8 +10,9 @@
 - TypeScript estricto: no usar `any`.
 - Nombres del dominio en español: producto, pedido, cooperativa.
 - Commits con Conventional Commits (feat:, fix:, docs:, test:, chore:).
-- Variables y funciones en camelCase: 'precioTotal', 'crearPedido'.
+- Variables y funciones en camelCase: `precioTotal`, `crearPedido`.
 ## No hacer
+- No leer, listar ni modificar archivos fuera de la carpeta `FERIA_ANDINA/`.
 - No agregar dependencias nuevas sin avisar.
 - No leer ni modificar archivos .env.
 - No cambiar la estructura de carpetas.
